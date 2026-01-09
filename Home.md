@@ -36,5 +36,16 @@ Flash attention: [2205.14135](https://arxiv.org/pdf/2205.14135)
 **归一化:** RMS Norm, Layer Norm  
 **激活:** GELU, SiLU, Swish  
 **融合算子:** FUSED MOE，KV Cache update  
+**集合通通：**  
+https://zhuanlan.zhihu.com/p/493092647  
+https://zhuanlan.zhihu.com/p/1912515046111699263  
 
 ### Step 3.算子开发核心概念、方法
+**MX精度：**   
+https://zhuanlan.zhihu.com/p/1895519138824319028  
+https://zhuanlan.zhihu.com/p/705420505  
+**计算切分**  
+https://zhuanlan.zhihu.com/p/1904506837543420662  
+https://zhuanlan.zhihu.com/p/1937449564509545940  
+
+
