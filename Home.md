@@ -25,13 +25,16 @@ https://zhuanlan.zhihu.com/p/25823976177
 **一文看懂 Attention - 知乎:**  
 https://zhuanlan.zhihu.com/p/91839581  
 
-**核心论文:**
+**核心论文:**  
 Attention is all you need: [1706.03762](https://arxiv.org/pdf/1706.03762)  
 Flash attention: [2205.14135](https://arxiv.org/pdf/2205.14135)  
 
 ### Step 2.理解LLM核心算子
 熟悉LLM结构对应的核心算子，理解核心算子原理与实现。  
 **注意力机制:** flash attention, softmax, GEMM  
+online softmax: https://zhuanlan.zhihu.com/p/5078640012  
+flash attention: https://zhuanlan.zhihu.com/p/663932651  
+
 **前馈网络:** Linear  
 **归一化:** RMS Norm, Layer Norm  
 **激活:** GELU, SiLU, Swish  
