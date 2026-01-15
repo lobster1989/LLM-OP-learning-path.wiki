@@ -36,7 +36,8 @@ online softmax:
 https://zhuanlan.zhihu.com/p/5078640012  
 flash attention:  
 https://zhuanlan.zhihu.com/p/663932651  
-https://www.zhihu.com/question/611236756/answer/3132304304  
+https://www.zhihu.com/question/611236756/answer/3132304304
+https://zhuanlan.zhihu.com/p/669926191  
 
 **前馈网络:** Linear  
 **归一化:** RMS Norm, Layer Norm  
