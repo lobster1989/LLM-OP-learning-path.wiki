@@ -32,7 +32,8 @@ Flash attention: [2205.14135](https://arxiv.org/pdf/2205.14135)
 ### Step 2.理解LLM核心算子
 熟悉LLM结构对应的核心算子，理解核心算子原理与实现。  
 **注意力机制:** flash attention, softmax, GEMM  
-online softmax: https://zhuanlan.zhihu.com/p/5078640012  
+online softmax:  
+https://zhuanlan.zhihu.com/p/5078640012  
 flash attention:  
 https://zhuanlan.zhihu.com/p/663932651  
 https://www.zhihu.com/question/611236756/answer/3132304304  
