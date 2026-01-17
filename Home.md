@@ -2,8 +2,8 @@ Welcome to the LLM-oprator-learning-path wiki!
 
 # LLM-learning-path
 ## 基本原则
-目标明确，步骤具体、可实现，时间周期可预计。
-开放式资料搜索 --> 概览+资料筛选 --> 粗读+概念学习 --> 重点精读+掌握实现细节
+目标明确，步骤具体、可实现，时间周期可预计  
+学习步骤：开放式资料搜索 --> 概览+资料筛选 --> 粗读+概念学习 --> 重点精读+掌握实现细节
 ## 学习目标
 1. 理解大语言模型核心结构
 2. 理解大语言模型核心结构到算子的映射
@@ -28,7 +28,6 @@ https://zhuanlan.zhihu.com/p/91839581
 
 **核心论文:**  
 Attention is all you need: [1706.03762](https://arxiv.org/pdf/1706.03762)  
-Flash attention: [2205.14135](https://arxiv.org/pdf/2205.14135)  
 
 ### Step 2.理解LLM核心算子
 熟悉LLM结构对应的核心算子，理解核心算子原理与实现。  
@@ -39,6 +38,7 @@ flash attention:
 https://zhuanlan.zhihu.com/p/663932651  
 https://www.zhihu.com/question/611236756/answer/3132304304  
 https://zhuanlan.zhihu.com/p/669926191  
+Flash attention原始论文: [2205.14135](https://arxiv.org/pdf/2205.14135)  
 
 **前馈网络:** Linear  
 **归一化:** RMS Norm, Layer Norm  
