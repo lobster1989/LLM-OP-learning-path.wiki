@@ -40,7 +40,9 @@ https://www.zhihu.com/question/611236756/answer/3132304304
 https://zhuanlan.zhihu.com/p/669926191  
 Flash attention原始论文: [2205.14135](https://arxiv.org/pdf/2205.14135)  
 
-**前馈网络:** Linear  
+**位置编码：**  
+
+**前馈网络:** FFN, Linear + 激活函数  
 **归一化:** RMS Norm, Layer Norm  
 **激活:** GELU, SiLU, Swish  
 **融合算子:** FUSED MOE，KV Cache update  
