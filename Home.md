@@ -1,4 +1,4 @@
-Welcome to the LLM-oprator-learning-path wiki!
+Welcome to the LLM-operator-learning-path wiki!
 
 # LLM-learning-path
 ## 基本原则
@@ -10,8 +10,8 @@ Welcome to the LLM-oprator-learning-path wiki!
 3. 理解核心算子实现
 4. 理解算子开发及优化核心概念、方法
 ## 步骤拆解
-### Step 1.理解大语言模型
-要求理解主流LLM核心概念和结构，但不需要追踪前沿模型算法，主要目标是理解模型结构到算子层面的映射。
+### Step 1.大语言模型核心架构学习
+要求理解主流LLM核心概念和结构，主要目标是理解模型结构到算子层面的映射。
 重点掌握transformer、attention、MHA、GQA、MQA、MOE概念及结构。
 
 **The Illustrated Transformer/GPT – Jay Alammar:**  
@@ -26,12 +26,16 @@ https://zhuanlan.zhihu.com/p/25823976177
 **一文看懂 Attention - 知乎:**  
 https://zhuanlan.zhihu.com/p/91839581  
 
-**核心论文:**  
+**Transfomer原始论文:**  
 Attention is all you need: [1706.03762](https://arxiv.org/pdf/1706.03762)  
 
-### Step 2.理解LLM核心算子
+**MOE:**  
+https://zhuanlan.zhihu.com/p/674698482  
+https://zhuanlan.zhihu.com/p/674162664  
+
+### Step 2.LLM核心算子学习  
 熟悉LLM结构对应的核心算子，理解核心算子原理与实现。  
-**注意力机制:** flash attention, softmax, GEMM  
+**注意力机制:**  
 online softmax:  
 https://zhuanlan.zhihu.com/p/5078640012  
 flash attention:  
@@ -40,13 +44,29 @@ https://www.zhihu.com/question/611236756/answer/3132304304
 https://zhuanlan.zhihu.com/p/669926191  
 Flash attention原始论文: [2205.14135](https://arxiv.org/pdf/2205.14135)  
 
-**位置编码：**  
+**KV cache update: **  
+https://zhuanlan.zhihu.com/p/662498827  
 
-**前馈网络:** FFN, Linear + 激活函数  
-**归一化:** RMS Norm, Layer Norm  
-**激活:** GELU, SiLU, Swish  
-**融合算子:** FUSED MOE，KV Cache update  
+**位置编码：**  
+RoPE（主流）, sincos, Alibi  
+https://zhuanlan.zhihu.com/p/454482273  
+https://zhuanlan.zhihu.com/p/1950727294072108401   
+RoPE原始论文：https://arxiv.org/pdf/2104.09864
+
+**前馈网络:**  
+FFN, Linear + 激活函数  
+
+**归一化:**  
+RMS Norm, Layer Norm  
+
+**激活:**  
+GELU, SiLU, Swish  
+
+**融合算子:**  
+FUSED MOE，KV Cache update  
+
 **集合通通：**  
+All gather, all reduce  
 https://zhuanlan.zhihu.com/p/493092647  
 https://zhuanlan.zhihu.com/p/1912515046111699263  
 
@@ -54,6 +74,7 @@ https://zhuanlan.zhihu.com/p/1912515046111699263
 **MX精度：**   
 https://zhuanlan.zhihu.com/p/1895519138824319028  
 https://zhuanlan.zhihu.com/p/705420505  
+
 **计算切分**  
 https://zhuanlan.zhihu.com/p/1904506837543420662  
 https://zhuanlan.zhihu.com/p/1937449564509545940  
