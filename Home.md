@@ -30,11 +30,16 @@ https://zhuanlan.zhihu.com/p/91839581
 Attention is all you need: [1706.03762](https://arxiv.org/pdf/1706.03762)  
 
 **MOE:**  
+https://zhuanlan.zhihu.com/p/680190127  
+https://zhuanlan.zhihu.com/p/1987208541124202922  
 https://zhuanlan.zhihu.com/p/674698482  
 https://zhuanlan.zhihu.com/p/674162664  
 
 ### Step 2.LLM核心算子学习  
-熟悉LLM结构对应的核心算子，理解核心算子原理与实现。  
+熟悉LLM结构对应的核心算子，理解核心算子原理与实现。 
+**算子映射：**  
+https://zhuanlan.zhihu.com/p/82041291421  
+
 **注意力机制:**  
 online softmax:  
 https://zhuanlan.zhihu.com/p/5078640012  
@@ -54,7 +59,9 @@ https://zhuanlan.zhihu.com/p/1950727294072108401
 RoPE原始论文：https://arxiv.org/pdf/2104.09864
 
 **前馈网络:**  
-FFN, Linear + 激活函数  
+FFN = Linear + 激活函数  
+https://zhuanlan.zhihu.com/p/1891081572305846495  
+https://zhuanlan.zhihu.com/p/1931517463117436795  
 
 **归一化:**  
 RMS Norm, Layer Norm  
@@ -63,7 +70,7 @@ RMS Norm, Layer Norm
 GELU, SiLU, Swish  
 
 **融合算子:**  
-FUSED MOE，KV Cache update  
+FUSED MOE：https://zhuanlan.zhihu.com/p/1991559229765599266  
 
 **集合通通：**  
 All gather, all reduce  
@@ -78,5 +85,13 @@ https://zhuanlan.zhihu.com/p/705420505
 **计算切分**  
 https://zhuanlan.zhihu.com/p/1904506837543420662  
 https://zhuanlan.zhihu.com/p/1937449564509545940  
+### Step 3.知识拓展  
+vLLM:   
+https://zhuanlan.zhihu.com/p/1984742841528902530  
+https://zhuanlan.zhihu.com/p/1988193790129902960  
+SGLANG:   
+https://zhuanlan.zhihu.com/p/1986026310913528033  
+https://zhuanlan.zhihu.com/p/1994495318197305400  
+
 
 
