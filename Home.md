@@ -41,13 +41,16 @@ https://zhuanlan.zhihu.com/p/674162664
 https://zhuanlan.zhihu.com/p/82041291421  
 
 **注意力机制:**  
-online softmax:  
-https://zhuanlan.zhihu.com/p/5078640012  
-flash attention:  
-https://zhuanlan.zhihu.com/p/663932651  
-https://www.zhihu.com/question/611236756/answer/3132304304  
-https://zhuanlan.zhihu.com/p/669926191  
-Flash attention原始论文: [2205.14135](https://arxiv.org/pdf/2205.14135)  
+https://www.zhihu.com/question/611236756/answer/3132304304(详细介绍FA背景和步骤)  
+https://zhuanlan.zhihu.com/p/669926191(详细介绍FA背景和步骤)  
+https://zhuanlan.zhihu.com/p/668888063(FA overall)  
+https://zhuanlan.zhihu.com/p/5078640012(online softmax)  
+https://zhuanlan.zhihu.com/p/663932651(FA v1)  
+https://zhuanlan.zhihu.com/p/670085985(FA v2)   
+FA原始论文:  
+[2205.14135](https://arxiv.org/pdf/2205.14135)  
+FA相关文章:  
+https://courses.cs.washington.edu/courses/cse599m/23sp/notes/flashattn.pdf  
 
 **KV cache update: **  
 https://zhuanlan.zhihu.com/p/662498827  
