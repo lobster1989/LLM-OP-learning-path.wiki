@@ -49,6 +49,7 @@ https://zhuanlan.zhihu.com/p/663932651(FA v1)
 https://zhuanlan.zhihu.com/p/670085985(FA v2)   
 FA原始论文:  
 [2205.14135](https://arxiv.org/pdf/2205.14135)  
+https://tridao.me/publications/flash2/flash2.pdf
 FA相关文章:  
 https://courses.cs.washington.edu/courses/cse599m/23sp/notes/flashattn.pdf  
 
